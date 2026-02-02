@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simulador de Arroz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="bg-scene" class="bg-scene" aria-hidden="true"></div>
+    <div class="layout">
+      <aside class="sidebar sidebar-left">
+        <div class="shop-header">
+          <svg class="shop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <h2>Loja</h2>
+        </div>
+        
+        <div id="shop-items" class="shop-items">
+        </div>
+      </aside>
+
+      <main class="game-area">
+        <div id="bg-icons" class="bg-icons" aria-hidden="true"></div>
+        <h1 class="title">simulador de malakas</h1>
+        <div class="counter">
+          <span id="count" class="count">0</span>
+          <span id="currency-label" class="label">scripts</span>
+          <div class="mps-display">por segundo: <span id="mps">0</span></div>
+        </div>
+
+        <button id="scriptButton" class="script-button" aria-label="Clique para ganhar scripts">
+          <span class="visually-hidden">Clique</span>
+          <div id="center-icon" class="center-icon"></div>
+        </button>
+
+        <p id="hint" class="hint">Clique para ganhar scripts</p>
+      </main>
+
+      <aside class="sidebar sidebar-right">
+        <div class="skins-header">
+          <svg class="shop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <h2>Skins</h2>
+        </div>
+        <div id="skins-list" class="skins-items"></div>
+      </aside>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
